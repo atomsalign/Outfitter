@@ -1,4 +1,9 @@
 # Outfitter
+
+## Changes in this fork
+
+- Fixes the error `Outfitter.lua: attempt to concatenate local 'pSlotName' (a nil value)` when you click a bag slot or any slot Outfitter does not track.
+
 Outfitter is an equipment management addon which gives you fast access to multiple outfits.
 
 # Pepo changes
