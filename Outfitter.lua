@@ -5578,6 +5578,13 @@ function Outfitter_PaperDollItemSlotButton_OnClick(pButton, pIgnoreModifiers)
 
 	gOutfitter_PaperDollItemSlotButton_OnClick(pButton, pIgnoreModifiers);
 
+	-- FIX: bag slots (and any slot not in Outfitter's list) have no inventory
+	-- slot name; QuickSlots can't handle them, so just bail out.
+	if not vInventorySlot then
+		OutfitterQuickSlots_Close();
+		return;
+	end
+
 	-- If there's an item on the cursor then open the slots otherwise
 	-- make sure they're closed
 
@@ -6154,6 +6161,7 @@ function OutfitterItemList_InventorySlotContainsItem(pEquippableItems, pInventor
 end
 
 function OutfitterQuickSlots_Open(pSlotName)
+	if not pSlotName then return; end -- FIX: guard against nil slot
 	local vPaperDollSlotName = "Character" .. pSlotName;
 
 	-- Hide the tooltip so that it isn't in the way
