@@ -1,12 +1,32 @@
 # Outfitter
 
+Outfitter saves your gear sets as outfits and switches between them. Built for the 1.12.1 client.
+
 ## Changes in this fork
 
-- Fixes the error `Outfitter.lua: attempt to concatenate local 'pSlotName' (a nil value)` when you click a bag slot or any slot Outfitter does not track.
+- Fixes the error `Outfitter.lua: attempt to concatenate local 'pSlotName' (a nil value)` when you click a bag slot, or another slot Outfitter does not track.
 
-Outfitter is an equipment management addon which gives you fast access to multiple outfits.
+## What it does
 
-# Pepo changes
-- Added small display of current outfits that can be enabled in options
-- Added 'Trash' and 'Boss' outfits that will be used depending on level of target
-- Added 'BeastTrash', 'UndeadTrash', 'DemonTrash', and 'Critter' outfits that will be applied after the regular Trash outfit depending on target creature type
+- Switches outfits from a menu, a key or a command.
+- Shows your current outfits in a small display. Turn it on in the options.
+- Wears a Trash or Boss outfit based on the level of your target.
+- Wears BeastTrash, UndeadTrash, DemonTrash and Critter outfits based on the creature type. These go on after the Trash outfit.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/outfitter` | List the outfit commands |
+| `/outfitter wear <outfit>` | Wear an outfit |
+| `/outfitter unwear <outfit>` | Take an outfit off |
+| `/outfitter toggle <outfit>` | Wear an outfit, or take it off |
+
+## Good to know
+
+- Set keys for 10 outfits under Key Bindings, Outfitter.
+
+## Credits
+
+- Original addon by John Stephen
+- Trash, Boss and creature type outfits, and the small display: [pepopo978](https://github.com/pepopo978)
